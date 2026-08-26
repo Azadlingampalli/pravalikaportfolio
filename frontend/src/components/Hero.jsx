@@ -155,7 +155,7 @@ export default function Hero() {
                       className="relative w-36 h-36 object-cover rounded-2xl border-2 border-slate-700 shadow-xl"
                     />*/}
                     <img
-                      src="http://localhost:8000/api/uploads/profile.jpg"
+                      src="https://pravalikaportfolio-1.onrender.com/api/uploads/profile.jpg"
                       alt="Pravalika Vemula"
                       className="relative w-36 h-36 object-cover rounded-2xl border-2 border-slate-700 shadow-xl"
                     />
