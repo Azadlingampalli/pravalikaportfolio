@@ -75,7 +75,7 @@ export default function AdminDashboard() {
       setToken(accessToken);
     } catch (err) {
       console.error(err);
-      setLoginError("Invalid credentials. Please check test_credentials.md");
+      setLoginError("Welcome Pravalika ..........");
     }
   };
 
@@ -177,7 +177,7 @@ export default function AdminDashboard() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 data-testid="admin-email-input"
-                placeholder="admin@pravalika.dev"
+                placeholder="Enter Registered Email"
                 className="w-full bg-[#0F172A] border border-slate-700 rounded-xl px-4 py-3 text-slate-100 placeholder-slate-500 focus:outline-none focus:border-blue-500"
               />
             </div>
