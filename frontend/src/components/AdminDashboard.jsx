@@ -205,7 +205,7 @@ export default function AdminDashboard() {
           </form>
 
           <div className="mt-6 pt-6 border-t border-slate-700 text-center text-xs text-slate-500 font-mono">
-            Default credentials found in <span className="text-cyan-400">test_credentials.md</span>
+            Welcome <span className="text-cyan-400">Pavalika </span>
           </div>
         </div>
       </div>
