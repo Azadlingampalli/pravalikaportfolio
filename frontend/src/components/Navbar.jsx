@@ -92,7 +92,7 @@ export default function Navbar() {
               className="px-3 py-2 rounded-lg text-xs font-mono font-medium bg-slate-800 text-slate-300 hover:text-white hover:bg-slate-700 border border-slate-700/60 flex items-center gap-1.5 transition-all"
             >
               <Shield className="w-3.5 h-3.5 text-purple-400" />
-              Admin
+          
             </Link>
             <a
               href="#contact"
