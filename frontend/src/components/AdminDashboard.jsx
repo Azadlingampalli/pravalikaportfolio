@@ -75,7 +75,7 @@ export default function AdminDashboard() {
       setToken(accessToken);
     } catch (err) {
       console.error(err);
-      setLoginError("Welcome Pravalika ..........");
+      setLoginError("Wrong Email Id or Password");
     }
   };
 
